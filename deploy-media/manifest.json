@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "files": [
+    {
+      "target": "site/media/company-introduction-v9.mp4",
+      "bytes": 19596061,
+      "sha256": "cc53d0a22d4b58fbcb191b3f442c908865aaf51a3b6f0bc8ab34f6305bfa97ae",
+      "parts": [
+        {
+          "path": "deploy-media/company-introduction-v9.mp4.part001",
+          "bytes": 10000000,
+          "sha256": "faf363279756723353a4ae5fa4585190b6eb2c282bd7c0fd30f2b6c93f5cdd46"
+        },
+        {
+          "path": "deploy-media/company-introduction-v9.mp4.part002",
+          "bytes": 9596061,
+          "sha256": "f3cc20ed0e1772b4eee5c705a902bdca504fb927770fd500630d709a0c7e7950"
+        }
+      ]
+    }
+  ]
+}
